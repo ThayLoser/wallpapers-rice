@@ -11,9 +11,10 @@
 > - [ ] Software configuration files
 > - [ ] Command-line tool configuration files
 > - [ ] Wallpaper collection
-> - [ ] AI policy
+> - [x] AI policy
 > - [ ] Star history
-> - [ ] Credits
+> - [x] Credits
+> - [ ] Wiki
 
 
 <h1 align="center">
@@ -73,10 +74,10 @@ The wallpaper-driven setup is designed to be **minimalistic**. It is not about h
 
 ## What this repository contains
 
-* A collection of wallpapers that are designed to work well with the wallpaper-driven setup.
-* A set of scripts and configuration files for multiple software that will automatically adapt to the colors of your wallpaper.
-* Guides and documentation on how to set it all up and customize it to your liking.
-* Additional quality-of-life tweaks that will make your Windows 11 experience more enjoyable.
+* **A collection of wallpapers** that are designed to work well with the wallpaper-driven setup.
+* **A set of scripts and configuration files** for multiple software that will automatically adapt to the colors of your wallpaper.
+* **Guides and documentation** on how to set it all up and customize it to your liking.
+* Additional **quality-of-life tweaks** that will make your Windows 11 experience more enjoyable.
 
 ## Software included:
 
@@ -97,6 +98,22 @@ The wallpaper-driven setup is designed to be **minimalistic**. It is not about h
 - [Fastfetch](https://github.com/fastfetch-cli/fastfetch) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
 - [Cava](https://github.com/karlstav/cava) - Cross-platform Audio Visualizer
 - [Yazi](https://github.com/sxyazi/yazi) - Blazing fast terminal file manager written in Rust, based on async I/O.
+
+## AI policy
+
+I have nothing against the usage of LLMs in the project — in fact, I use them myself. I believe that AI can speed up development in a lot of meaningful ways and be a useful tool for learning new concepts.
+
+However, using AI cannot act as an excuse for failing to understand, review, and test the changes proposed. Furthermore, I expect communication with a real person, not a computer. This includes but is not limited to PR/issue text generation, comments in discussions, etc. A short summary of minor changes can be generated and does not need to be disclosed explicitly, but the reasoning and motivation behind a change must come from the contributor and reflect their own understanding.
+
+Note that PRs that fail to adhere to these requirements may be rejected without further notice.
+
+## Credits
+
+- [MrDLingters](https://github.com/MrDLingters) - Motivated me to start this project.
+- [r/unixporn](https://www.reddit.com/r/unixporn/) - For the inspiration.
+- [pywal16](https://github.com/eylles/pywal16) - 16 colors fork of pywal - Generate and change color-schemes on the fly.
+
+
 
 <!-- ## Installation
 
