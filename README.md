@@ -1,7 +1,8 @@
 > [!IMPORTANT]
 > **This repository is highly under development.**
 >
-> Updates and features will be added in the future. Please check back often for updates.
+> Updates and features will be added. Please check back often. 
+> **Last update**: 05/10/2026 (dd/mm/yyyy)
 >
 > **Checklist of features:**
 > - [ ] Logo and image of the setup
@@ -28,58 +29,26 @@
 <h3 align="center">
   <a href="#what-it-means-to-have-a-wallpaper-driven-setup">Explanation</a>
   <span> · </span>
-  <a href="#software-included">Software</a>
+  <a href="https://github.com/ThayLoser/wallpapers-rice/wiki/Getting-Started">Getting Started</a>
   <span> · </span>
-  <a href="#command-line-tools-included">CLIs</a>
-  <span> · </span>
+  <a href="https://github.com/ThayLoser/wallpapers-rice/wiki">Wiki</a>
 </h3>
 
-<!-- <div align="center">
-    <table>
-      <tr>
-        <td colspan="2">
-          <img width="1613" height="981" alt="image" src="https://github.com/user-attachments/assets/7952a912-7fbc-4186-b467-a08dd7e71e22" />
-        </td>
-      </tr>
-      <tr>
-        <td width="50%">
-          <img width="1623" height="987" alt="image" src="https://github.com/user-attachments/assets/580bf9d6-db85-4fde-b599-82ba2a28cc51" />
-        </td>
-        <td width="50%">
-          <img width="1623" height="987" alt="image" src="https://github.com/user-attachments/assets/64fcd709-5917-432c-a418-2e07527343d2" />
-        </td>
-      </tr>
-    </table>
-</div>
-<div align="center">
-    <sub>
-      Adaptive themes are optional. Everything is (or will be) customizable.
-    </sub>
-</div> -->
+## What it means
 
-<!-- > [!IMPORTANT]
-> **Sonora is not a piracy tool.**
->
-> Sonora is not a platform for obtaining or sharing copyrighted material. We will not implement any functions that can be used to export decrypted streams, DRM licenses, content keys, or to convert protected streams into media files.
->
-> Sonora is not designed to circumvent subscriptions or other restrictions put in place by music streaming platforms. If the service demands that you have a valid subscription in order to play back their tracks, so will Sonora.
->
-> Features aimed at ripping, downloading, distributing, or gaining access to protected streaming content are out of scope for the project. -->
-
-## What it means to have a wallpaper-driven setup
-
-The idea is to have a setup that **adapts to your wallpaper**. This means that the colors of your taskbar, software, tiling manager,... will change based on the colors of your wallpaper. It should also support **dynamic wallpapers**, meaning that if your wallpaper changes, the colors of your setup will change accordingly.
-
-The wallpaper-driven setup is designed to be **minimalistic**. It is not about having a lot of features or options, but rather about having a clean and simple setup that works well with your wallpaper. The **speed** and **performance** of the setup is also a priority, as it should not slow down your system or consume too many resources.
+- A wallpaper-driven setup **adapts to your wallpaper**. This means the colors of your taskbar, apps, tiling manager, and other UI elements change based on the tones in your wallpaper.
+- It also supports **dynamic wallpapers**, so when your wallpaper changes, your setup updates to match it automatically.
+- The goal is to keep the overall experience **minimal, clean, and cohesive**.
+- **Speed and performance** are important, so the setup stays lightweight without sacrificing responsiveness.
 
 ## What this repository contains
+  
+* **Wallpapers** selected to complement the wallpaper-driven setup.
+* **Scripts and configuration files** for customizing supported software to match your wallpaper's colors.
+* **Setup and customization guides** to help you get started and tailor the experience.
+* **Windows 11 quality-of-life tweaks** for a more polished desktop.
 
-* **A collection of wallpapers** that are designed to work well with the wallpaper-driven setup.
-* **A set of scripts and configuration files** for multiple software that will automatically adapt to the colors of your wallpaper.
-* **Guides and documentation** on how to set it all up and customize it to your liking.
-* Additional **quality-of-life tweaks** that will make your Windows 11 experience more enjoyable.
-
-## Software included:
+## Software included
 
 - [YASB](https://github.com/amnweb/yasb) - A highly configurable Windows status bar written in Python.
 - [Komorebi](https://github.com/komorebi) - A tiling window manager for Windows.
@@ -92,7 +61,7 @@ The wallpaper-driven setup is designed to be **minimalistic**. It is not about h
 - [Visual Studio Code](https://github.com/microsoft/vscode) - Open source code editor.
 - [THide](https://github.com/amnweb/thide) - A lightweight Windows 10/11 application to hide/show the taskbar with system tray and CLI control
 
-## Command-line tools included:
+## Command-line tools included
 
 - [Oh My Posh](https://github.com/jandedobbeleer/oh-my-posh) - The most customisable and low-latency cross platform/shell prompt renderer.
 - [Fastfetch](https://github.com/fastfetch-cli/fastfetch) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
