@@ -1,0 +1,76 @@
+name: Bug Report
+description: Report a broken link, script error, or tool integration issue in Wallpaper Rice.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue. Please fill out the details below using your own words (see our [AI Policy](https://github.com/ThayLoser/wallpapers-rice#ai-policy)).
+  - type: dropdown
+    id: windows_version
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 11 (24H2 / 25H2 / 26H2)
+        - Windows 11 (22H2 / 23H2)
+        - Windows 10
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: powershell_version
+    attributes:
+      label: PowerShell Version
+      description: Run `pwsh --version` or `$PSVersionTable.PSVersion`.
+      placeholder: "e.g., PowerShell 7.4.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: affected_component
+    attributes:
+      label: Affected Tool or Component
+      options:
+        - pywal16
+        - Core Scripts (scripts/)
+        - Documentation / Wiki
+        - YASB
+        - Komorebi
+        - Nilesoft Shell
+        - PowerShell 7+
+        - Chromium Browsers
+        - Firefox Browsers
+        - Spicetify (WIP)
+        - Windhawk
+        - Visual Studio Code
+        - THide
+        - Oh My Posh
+        - Fastfetch
+        - Cava
+        - Yazi
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Exact commands or configuration steps that trigger the issue.
+      placeholder: |
+        1. Run '...'
+        2. Observe error '...'
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Output or Screenshots
+      description: Paste any terminal output (redact personal usernames/paths).
+    validations:
+      required: false

@@ -1,0 +1,49 @@
+name: Feature or Tool Request
+description: Propose a new tool module, palette integration, or documentation improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea or request a new Windows 11 / `pywal16` integration. Please describe your reasoning clearly in your own words.
+  - type: dropdown
+    id: proposal_type
+    attributes:
+      label: Proposal Type
+      options:
+        - New Software / CLI Module
+        - Existing Module Enhancement
+        - Core Script / Automation
+        - Documentation / Wiki Improvement
+        - Curated Wallpaper / Palette Addition
+    validations:
+      required: true
+  - type: input
+    id: target_tool
+    attributes:
+      label: Target Tool or Area
+      placeholder: "e.g., WezTerm, GlazeWM, Spicetify pywal16 reload"
+    validations:
+      required: true
+  - type: input
+    id: upstream_url
+    attributes:
+      label: Official Upstream Repository / Homepage (if adding a tool)
+      placeholder: "https://github.com/owner/repo"
+    validations:
+      required: false
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Motivation & Expected Behavior
+      description: Explain why this fits Wallpaper Rice's minimal, lightweight, wallpaper-driven goal.
+    validations:
+      required: true
+  - type: checkboxes
+    id: testing_willingness
+    attributes:
+      label: Testing & Verification
+      options:
+        - label: I am willing to test this change on Windows 11 and help submit a PR if approved.
+          required: false

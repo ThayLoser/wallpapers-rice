@@ -1,274 +1,157 @@
-> [!IMPORTANT]
-> **This repository is highly under development.**
->
-> Updates and features will be added. Please check back often. 
-> **Last update**: 05/10/2026 (dd/mm/yyyy)
->
-> **Checklist of features:**
-> - [ ] Logo and image of the setup
-> - [x] Explanation of what it means to have a wallpaper-driven setup
-> - [x] List of software included in the setup
-> - [x] List of command-line tools included in the setup
-> - [ ] Software configuration files
-> - [ ] Command-line tool configuration files
-> - [ ] Wallpaper collection
-> - [x] AI policy
-> - [ ] Star history
-> - [x] Credits
-> - [ ] Wiki
+<div align="center">
 
+# Wallpaper Rice
 
-<h1 align="center">
-  <span>Wallpaper Rice</span>
-</h1>
+**A lightweight, wallpaper-driven desktop setup for Windows 11 powered by `pywal16`.**
 
-<p align="center">
-  <span align="center">A <strong>wallpaper-driven setup</strong> for Windows 11, using pywal16.</span>
+<p>
+  <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg" /></a>
+  <img alt="Platform: Windows 11" src="https://img.shields.io/badge/Platform-Windows%2011-0078D4?logo=windows11&logoColor=white" />
+  <a href="https://github.com/eylles/pywal16"><img alt="Powered by pywal16" src="https://img.shields.io/badge/Colors-pywal16-6951B3" /></a>
 </p>
 
-<h3 align="center">
-  <a href="#what-it-means-to-have-a-wallpaper-driven-setup">Explanation</a>
-  <span> · </span>
-  <a href="https://github.com/ThayLoser/wallpapers-rice/wiki/Getting-Started">Getting Started</a>
-  <span> · </span>
+<h3>
+  <a href="#what-it-means">Overview</a>
+  <span> &middot; </span>
+  <a href="#quick-start">Quick Start</a>
+  <span> &middot; </span>
+  <a href="#software-included">Software</a>
+  <span> &middot; </span>
+  <a href="#command-line-tools-included">CLI Tools</a>
+  <span> &middot; </span>
   <a href="https://github.com/ThayLoser/wallpapers-rice/wiki">Wiki</a>
+  <span> &middot; </span>
+  <a href="https://github.com/ThayLoser/wallpapers-rice/discussions">Discussions</a>
 </h3>
 
-## What it means
+</div>
 
-- A wallpaper-driven setup **adapts to your wallpaper**. This means the colors of your taskbar, apps, tiling manager, and other UI elements change based on the tones in your wallpaper.
-- It also supports **dynamic wallpapers**, so when your wallpaper changes, your setup updates to match it automatically.
-- The goal is to keep the overall experience **minimal, clean, and cohesive**.
-- **Speed and performance** are important, so the setup stays lightweight without sacrificing responsiveness.
+> [!IMPORTANT]
+> **This repository is actively under development.**
+>
+> **Last update:** 2026-12-06
+>
+> **Feature checklist:**
+>
+> - [ ] Logo and desktop showcase screenshots (`assets/`)
+> - [x] Explanation of a wallpaper-driven setup
+> - [x] Synchronized list of supported software and CLI tools
+> - [x] Modular per-tool configuration layout (`configs/`)
+> - [x] Core setup, backup, and quality-check scripts (`scripts/`)
+> - [ ] Exported personal application dotfiles (`configs/*/`)
+> - [ ] Curated wallpaper collection (`wallpapers/`)
+> - [x] Sample portable color palette (`color_palettes/`)
+> - [x] Community governance, templates, and CI quality gates
+> - [x] AI policy and credits
+> - [x] Synchronized GitHub Wiki
 
-## What this repository contains
-  
-* **Wallpapers** selected to complement the wallpaper-driven setup.
-* **Scripts and configuration files** for customizing supported software to match your wallpaper's colors.
-* **Setup and customization guides** to help you get started and tailor the experience.
-* **Windows 11 quality-of-life tweaks** for a more polished desktop.
+---
 
-## Software included
+## Preview
 
-- [YASB](https://github.com/amnweb/yasb) - A highly configurable Windows status bar written in Python.
-- [Komorebi](https://github.com/komorebi) - A tiling window manager for Windows.
-- [Nilesoft-Shell](https://github.com/moudey/Shell) - Powerful context menu manager for Windows File Explorer.
-- [Powershell 7+](https://github.com/PowerShell/PowerShell) - PowerShell for every system!
-- Chromium-based browsers - Google Chrome, Microsoft Edge, Brave, Vivaldi, Opera, [Helium Browser](https://github.com/imputnet/helium), etc.
-- Firefox-based browsers - Mozilla Firefox, Waterfox, Pale Moon, [Zen Browser](https://github.com/zen-browser), etc.
-- [Spicetify](https://github.com/spicetify) - Command-line tool to customize the official Spotify client. **(work in progress)**
-- [Windhawk](https://github.com/ramensoftware/windhawk) - The customization marketplace for Windows programs.
-- [Visual Studio Code](https://github.com/microsoft/vscode) - Open source code editor.
-- [THide](https://github.com/amnweb/thide) - A lightweight Windows 10/11 application to hide/show the taskbar with system tray and CLI control
+Desktop showcase screenshots (`banner.png`, `preview-dark.png`, and `preview-light.png`) are tracked via drop-in slots in [`assets/`](./assets/README.md). Real screenshots will appear here once captured on Windows 11.
 
-## Command-line tools included
+## What It Means
 
-- [Oh My Posh](https://github.com/jandedobbeleer/oh-my-posh) - The most customisable and low-latency cross platform/shell prompt renderer.
-- [Fastfetch](https://github.com/fastfetch-cli/fastfetch) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
-- [Cava](https://github.com/karlstav/cava) - Cross-platform Audio Visualizer
-- [Yazi](https://github.com/sxyazi/yazi) - Blazing fast terminal file manager written in Rust, based on async I/O.
+- A wallpaper-driven setup **adapts to your wallpaper**: taskbar, tiling manager, shell, editor, and terminal colors follow the dominant tones of your background image.
+- **Dynamic wallpaper support**: changing your wallpaper updates generated palette files and downstream themes automatically.
+- **Minimal, clean, and cohesive**: every module is independent so you can adopt the full rice or pick only the tools you use.
+- **Speed and performance first**: lightweight configs and on-demand scripts with zero heavy background polling daemons.
 
-## AI policy
+> [!NOTE]
+> Tested primarily on **Windows 11** with **PowerShell 7+**. Windows 10 is best-effort; some native styling features and icon fonts (`Segoe Fluent Icons`) require manual adjustments on Windows 10.
 
-I have nothing against the usage of LLMs in the project — in fact, I use them myself. I believe that AI can speed up development in a lot of meaningful ways and be a useful tool for learning new concepts.
+## What This Repository Contains
 
-However, using AI cannot act as an excuse for failing to understand, review, and test the changes proposed. Furthermore, I expect communication with a real person, not a computer. This includes but is not limited to PR/issue text generation, comments in discussions, etc. A short summary of minor changes can be generated and does not need to be disclosed explicitly, but the reasoning and motivation behind a change must come from the contributor and reflect their own understanding.
+- **Modular tool slots** ([`configs/`](./configs/README.md)) for 10 desktop applications and 4 CLI utilities with portable target paths.
+- **Core PowerShell utilities** ([`scripts/`](./scripts/)) for prerequisite checking, timestamped configuration backups, safe `pywal16` palette generation, and repository validation.
+- **Sample color palette & drop-in folders** ([`color_palettes/`](./color_palettes/README.md), [`wallpapers/`](./wallpapers/README.md), and [`assets/`](./assets/README.md)).
+- **Synchronized Wiki guides** in the [Wallpaper Rice Wiki](https://github.com/ThayLoser/wallpapers-rice/wiki).
 
-Note that PRs that fail to adhere to these requirements may be rejected without further notice.
+## Quick Start
 
-## Credits
+### Prerequisites
 
-- [MrDLingters](https://github.com/MrDLingters) - Motivated me to start this project.
-- [r/unixporn](https://www.reddit.com/r/unixporn/) - For the inspiration.
-- [pywal16](https://github.com/eylles/pywal16) - 16 colors fork of pywal - Generate and change color-schemes on the fly.
+- **OS**: Windows 11 (recommended)
+- **Shell**: [PowerShell 7+](https://github.com/PowerShell/PowerShell) (`pwsh`)
+- **Palette engine**: [Python 3.5+](https://www.python.org/downloads/), [ImageMagick](https://imagemagick.org), and [pywal16](https://github.com/eylles/pywal16)
+- **Fonts**: `Segoe Fluent Icons` (built into Windows 11) and a patched [Nerd Font](https://www.nerdfonts.com/) (e.g., `JetBrainsMono Nerd Font`)
 
+### Run Core Utilities
 
+```powershell
+# 1. Verify required tools on your system (read-only)
+pwsh -NoProfile -File .\scripts\Check-Prerequisites.ps1 -IncludeOptional
 
-<!-- ## Installation
+# 2. Back up your existing user configurations before changing anything
+pwsh -NoProfile -File .\scripts\Backup-Configs.ps1 -All -WhatIf
+pwsh -NoProfile -File .\scripts\Backup-Configs.ps1 -All
 
-### macOS
-
-Install with [Brew](https://brew.sh/):
-
-```sh
-brew install --cask nolight132/tap/sonora
+# 3. Generate a pywal16 color palette from a wallpaper (dry-run first)
+pwsh -NoProfile -File .\scripts\Apply-Wallpaper.ps1 -WallpaperPath "C:\path\to\wallpaper.jpg" -WhatIf
 ```
 
-After installing (thanks Apple):
+For full step-by-step instructions, read [Getting Started](https://github.com/ThayLoser/wallpapers-rice/wiki/Getting-Started) and [Customization](https://github.com/ThayLoser/wallpapers-rice/wiki/Customization) on the Wiki.
 
-```sh
-xattr -dr com.apple.quarantine /Applications/Sonora.app
-```
+## Software Included
 
+Each application has a self-contained module slot under [`configs/software/`](./configs/README.md#desktop-software):
 
-### Linux
+- [YASB](https://github.com/amnweb/yasb) ([module](./configs/software/yasb/README.md)) — Highly configurable Windows status bar written in Python and QML.
+- [Komorebi](https://github.com/LGUG2Z/komorebi) ([module](./configs/software/komorebi/README.md)) — Tiling window manager for Windows.
+- [Nilesoft Shell](https://github.com/moudey/Shell) ([module](./configs/software/nilesoft-shell/README.md)) — Context menu manager for Windows File Explorer.
+- [PowerShell 7+](https://github.com/PowerShell/PowerShell) ([module](./configs/software/powershell/README.md)) — Cross-platform modern PowerShell shell and profile.
+- Chromium-based browsers — Chrome, Edge, Brave, Vivaldi, Opera, [Helium Browser](https://github.com/imputnet/helium) ([module](./configs/software/chromium-browsers/README.md)).
+- Firefox-based browsers — Firefox, Waterfox, Pale Moon, [Zen Browser](https://github.com/zen-browser/desktop) ([module](./configs/software/firefox-browsers/README.md)).
+- [Spicetify](https://github.com/spicetify/cli) ([module](./configs/software/spicetify/README.md)) — Command-line tool to customize the Spotify client **(Work in Progress)**.
+- [Windhawk](https://github.com/ramensoftware/windhawk) ([module](./configs/software/windhawk/README.md)) — Customization marketplace for Windows programs.
+- [Visual Studio Code](https://github.com/microsoft/vscode) ([module](./configs/software/vscode/README.md)) — Extensible code editor.
+- [THide](https://github.com/amnweb/thide) ([module](./configs/software/thide/README.md)) — Lightweight Windows 10/11 utility to hide/show the taskbar via tray or CLI.
 
-#### Arch
+## Command-Line Tools Included
 
-Install from the AUR with your AUR helper of choice:
+Each CLI utility has a self-contained module slot under [`configs/cli/`](./configs/README.md#command-line-tools):
 
-```sh
-yay -S sonora-bin
-```
+- [Oh My Posh](https://github.com/jandedobbeleer/oh-my-posh) ([module](./configs/cli/oh-my-posh/README.md)) — Customizable, low-latency prompt theme engine.
+- [Fastfetch](https://github.com/fastfetch-cli/fastfetch) ([module](./configs/cli/fastfetch/README.md)) — Fast, feature-rich system information tool.
+- [Cava](https://github.com/karlstav/cava) ([module](./configs/cli/cava/README.md)) — Cross-platform audio visualizer.
+- [Yazi](https://github.com/sxyazi/yazi) ([module](./configs/cli/yazi/README.md)) — Blazing-fast terminal file manager written in Rust.
 
-`sonora-bin` installs the prebuilt release binary. `sonora` builds the same version from source
-instead, which takes a while on a Rust and GPUI tree but links against your own system libraries:
-
-```sh
-yay -S sonora
-```
-
-Either `pipewire-alsa` or `pulseaudio-alsa` is required, matching your sound server.
-
-#### Flatpak
-
-Add the Sonora repository (updates with `flatpak update`):
-
-```sh
-flatpak install --user https://sonorahq.github.io/sonora/sonora.flatpakref
-```
-
-#### AppImage
-
-Download the `x86_64` AppImage from the
-[latest release](https://github.com/sonorahq/sonora/releases/latest), make it executable and run
-it:
-
-```sh
-chmod +x sonora-*.AppImage
-./sonora-*.AppImage
-```
-
-An `aarch64` build is published beside it. The AppImage carries no Vulkan driver and no ALSA
-bridge, so both still come from your system. It does not update itself, but it carries its update
-information, so [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) or an
-AppImage manager such as [AppManager](https://github.com/kem-a/AppManager) can fetch a new release
-for you.
-
-### Nix
-
-The flake packages the latest tagged release binary or builds from source if unavailable for your platform.
-
-```nix
-inputs.sonora.url = "github:sonorahq/sonora";
-```
+## Repository Structure
 
 ```text
-inputs.sonora.packages.${system}.default
-inputs.sonora.packages.${system}.sonora (build from source)
-inputs.sonora.packages.${system}.sonora-bin (prebuilt, if available)
+wallpapers-rice/
+├── .github/           # Issue forms, PR checklist, and CI quality workflows
+├── assets/            # Showcase screenshots and banner drop-in slots
+├── color_palettes/    # Sample pywal16 JSON palettes and schema notes
+├── configs/           # 14 modular software & CLI slots (pick-and-choose)
+├── scripts/           # Core PowerShell 7+ utilities & repo quality validator
+├── wallpapers/        # Curated wallpaper drop-in directory & attribution log
+├── CHANGELOG.md       # Release history (Keep a Changelog)
+├── CODE_OF_CONDUCT.md # Contributor Covenant v2.1
+├── CONTRIBUTING.md    # Contribution workflow and verification steps
+└── LICENSE            # MIT License
 ```
 
-You can set configuration options via the included Home Manager module under `programs.sonora`:
+## Contributing
 
-```nix
-{
-  imports = [ inputs.sonora.homeManagerModules.default ];
-  programs.sonora = {
-    enable = true;
-    settings = {
-      provider = "youtube";
-      appearance.theme = "dark";
-    };
-  };
-}
-```
+Contributions are welcome. Please read [CONTRIBUTING.md](./CONTRIBUTING.md), follow the [Code of Conduct](./CODE_OF_CONDUCT.md), and check [What to contribute](https://github.com/ThayLoser/wallpapers-rice/wiki/What-to-contribute) on the Wiki. For questions or sharing your setup, use [GitHub Discussions](https://github.com/ThayLoser/wallpapers-rice/discussions).
 
-### Windows
+## AI Policy
 
-#### Installer
+I have nothing against the usage of LLMs in the project—in fact, I use them myself. I believe AI can speed up development in meaningful ways and help with learning new concepts.
 
-Download and run the [installer](https://github.com/sonorahq/sonora/releases/latest/download/Sonora-Setup.exe),
-or the [ARM installer](https://github.com/sonorahq/sonora/releases/latest/download/Sonora-Setup-arm64.exe)
-on Windows on ARM.
+However, using AI cannot act as an excuse for failing to understand, review, and test the changes proposed. Furthermore, I expect communication with a real person, not a computer. This includes PR/issue text, comments in discussions, and review replies. A short summary of minor changes may be AI-assisted without explicit disclosure, but the reasoning and motivation behind every change must come from the contributor and reflect their own understanding.
 
-#### Portable
-
-Download the latest `windows-msvc.exe` for your architecture from [Releases](https://github.com/sonorahq/sonora/releases/latest).
-
-## Community
-
-Feel free to join our [Discord](https://discord.gg/a8N8Tx23rV) server and [Matrix](https://matrix.to/#/#sonora:nolight.dev) space.
-Discord is the primary one, but we do have a Matrix bridge.
-
-## AI policy
-
-We have nothing against the usage of LLMs in the project — in fact, we use them ourselves.
-We believe that AI can speed up development in a lot of meaningful ways and be a useful
-tool for learning new concepts. We have also found it particularly helpful for
-contributing to substantial codebases such as GPUI and librespot, where it has helped
-us quickly locate the relevant parts of the code.
-
-**However**, using AI cannot act as an excuse for failing to
-understand, review, and test the changes proposed. Furthermore, we expect communication
-with a real person, not a computer. This includes but is not limited to PR/issue text
-generation, comments in discussions, etc. A short summary of minor changes can be
-generated and does not need to be disclosed explicitly, but the reasoning and motivation
-behind a change must come from the contributor and reflect their own understanding.
-
-Note that PRs that fail to adhere to these requirements may be rejected without further notice.
-
-AI-assisted proofreading and translation of human-written text are permitted.
-
-## Translations -->
-
-<!-- i18n:start -->
-
-<!-- | Language | Translated | Coverage |
-| --- | --- | --- |
-| English (`en-US`) | 749/749 | 100% |
-| Deutsch (`de`) | 628/749 | 84% |
-| Español (`es`) | 690/749 | 92% |
-| Français (`fr`) | 749/749 | 100% |
-| Italiano (`it`) | 605/749 | 81% |
-| Bahasa Indonesia (`id`) | 605/749 | 81% |
-| 日本語 (`ja`) | 605/749 | 81% |
-| Русский (`ru`) | 711/749 | 95% |
-| Українська (`uk`) | 711/749 | 95% |
-| Polski (`pl`) | 711/749 | 95% |
-| Čeština (`cs`) | 743/749 | 99% |
-| Português (Brasil) (`pt-BR`) | 605/749 | 81% |
-| 简体中文 (`zh-CN`) | 605/749 | 81% |
-| Türkçe (`tr`) | 605/749 | 81% |
-| Shqip (`sq`) | 714/749 | 95% | -->
-
-<!-- i18n:end -->
-
-<!-- ## Star History
-
-<a href="https://www.star-history.com/?repos=sonorahq%2Fsonora&type=date&logscale=&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sonorahq/sonora&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sonorahq/sonora&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sonorahq/sonora&type=date&legend=top-left" />
- </picture>
-</a>
+Pull requests that fail to adhere to these requirements may be rejected without further notice.
 
 ## Credits
 
-Sonora is built with the help of some incredible open-source projects, including:
-
-- [Zed](https://github.com/zed-industries/zed) — a wonderful editor (~~ab~~)used by all core team members. Conveniently provides `gpui` — their native Rust rendering stack.
-- [librespot](https://github.com/librespot-org/librespot) — Spotify playback and library integration.
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) — certain YouTube ideas implemented in [ytmusic-rs](https://github.com/sonorahq/ytmusic-rs) :)
-
-## Code signing
-Sonora has applied for code signing through SignPath Foundation. Current releases are not yet signed through SignPath Foundation. If approved, signed releases will use free code signing provided by SignPath.io, with a certificate by SignPath Foundation.
+- [MrDLingters](https://github.com/MrDLingters) — Motivated me to start this project.
+- [r/unixporn](https://www.reddit.com/r/unixporn/) — Inspiration for desktop customization and cohesion.
+- [pywal16](https://github.com/eylles/pywal16) — 16-color palette generator powering the wallpaper-driven workflow.
+- [YASB](https://github.com/amnweb/yasb) — Inspiration for Windows desktop polish and repository documentation standards.
 
 ## License
 
-Copyright (C) 2026 Sonora Contributors.
-
-Sonora is free software, released under the [GNU General Public License version
-3 or later](COPYING).
-
-Sonora is an unofficial client and is not affiliated with, endorsed by, or
-sponsored by Spotify AB.
-
-The binary also embeds the [Inter](https://github.com/rsms/inter) typeface (SIL
-Open Font License 1.1) and four interchangeable icon sets:
-[Lucide](https://lucide.dev) (ISC), [Iconoir](https://iconoir.com) (MIT),
-[Remix Icon](https://remixicon.com) 4.8.0 (Apache 2.0) and the
-[Solar](https://www.figma.com/community/file/1166831539721848736) Linear set
-(CC BY 4.0, by 480 Design). Each pack keeps its licence beside its files in
-`assets/icons`. `THIRD-PARTY.md` lists every bundled dependency. -->
+Copyright (c) 2026 ThayLoser. Released under the [MIT License](./LICENSE).
