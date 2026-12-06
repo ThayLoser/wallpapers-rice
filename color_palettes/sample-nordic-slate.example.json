@@ -1,0 +1,28 @@
+{
+  "checksum": "345700430452355fd27b7b2f620e6cf9",
+  "wallpaper": "%USERPROFILE%/Pictures/Wallpapers/sample-nordic-slate.jpg",
+  "alpha": "100",
+  "special": {
+    "background": "#151d33",
+    "foreground": "#c4c6cc",
+    "cursor": "#c4c6cc"
+  },
+  "colors": {
+    "color0": "#151d33",
+    "color1": "#5290B6",
+    "color2": "#6EA7C6",
+    "color3": "#A5A6A6",
+    "color4": "#C2C1BA",
+    "color5": "#8DB9CE",
+    "color6": "#B2C7CD",
+    "color7": "#c4c6cc",
+    "color8": "#646b7b",
+    "color9": "#5290B6",
+    "color10": "#6EA7C6",
+    "color11": "#A5A6A6",
+    "color12": "#C2C1BA",
+    "color13": "#8DB9CE",
+    "color14": "#B2C7CD",
+    "color15": "#c4c6cc"
+  }
+}

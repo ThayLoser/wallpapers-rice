@@ -1,0 +1,28 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary, log, and backup files
+*.tmp
+*.temp
+*.bak
+*.log
+diff.txt
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/

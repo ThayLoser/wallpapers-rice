@@ -1,0 +1,7 @@
+# Ignore OS metadata and temporary cache files inside wallpapers/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
