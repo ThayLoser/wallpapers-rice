@@ -67,7 +67,7 @@ function Add-Finding {
     })
 }
 
-function Get-RepoFiles {
+function Get-RepoFile {
     param([string]$RootPath)
     $all = Get-ChildItem -LiteralPath $RootPath -Recurse -File -Force
     return @($all | Where-Object { $_.FullName -notmatch '[\\/]\.git([\\/]|$)' })
@@ -93,7 +93,7 @@ function ConvertTo-GitHubSlug {
     return $clean
 }
 
-function Get-MarkdownHeadings {
+function Get-MarkdownHeading {
     param([string[]]$Lines)
     $slugs = New-Object System.Collections.Generic.HashSet[string]
     $counts = @{}
@@ -136,7 +136,7 @@ function Test-ScopeHygieneAndSyntax {
         [string]$RootPath,
         [string]$ScopeName
     )
-    $files = Get-RepoFiles -RootPath $RootPath
+    $files = Get-RepoFile -RootPath $RootPath
     $scratchExact = @("diff.txt", "thumbs.db", ".ds_store")
     $scratchExts = @(".tmp", ".bak", ".temp")
     $secretExts = @(".pem", ".key")
@@ -248,7 +248,7 @@ function Test-ScopeHygieneAndSyntax {
     foreach ($md in $mdFiles) {
         $rel = Get-RelativePathSafe -BasePath $RootPath -FullPath $md.FullName
         $lines = Get-Content -LiteralPath $md.FullName -Encoding UTF8
-        $headings = Get-MarkdownHeadings -Lines $lines
+        $headings = Get-MarkdownHeading -Lines $lines
         $mdDir = Split-Path -Parent $md.FullName
         $inFence = $false
         $ln = 0
@@ -293,7 +293,7 @@ function Test-ScopeHygieneAndSyntax {
                 }
                 elseif ($targetAnchor -and (Test-Path -LiteralPath $resolvedTarget -PathType Leaf) -and ([System.IO.Path]::GetExtension($resolvedTarget).ToLowerInvariant() -eq ".md")) {
                     $targetLines = Get-Content -LiteralPath $resolvedTarget -Encoding UTF8
-                    $targetHeadings = Get-MarkdownHeadings -Lines $targetLines
+                    $targetHeadings = Get-MarkdownHeading -Lines $targetLines
                     if (-not $targetHeadings.Contains($targetAnchor)) {
                         Add-Finding -CheckName "InternalLinksAndAnchors" -Scope $ScopeName -Severity "Error" -FilePath $rel -Line $ln -Message "Broken cross-file anchor '$target'."
                     }
