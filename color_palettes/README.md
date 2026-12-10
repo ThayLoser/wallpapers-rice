@@ -16,3 +16,4 @@ This directory holds lightweight sample and exported `pywal16` JSON color palett
 ## Included Reference Files
 
 - [sample-nordic-slate.example.json](./sample-nordic-slate.example.json) — Portable sample `pywal16` JSON palette matching the Getting Started example.
+- [space-black-hole.json](./space-black-hole.json) — Exported `pywal16` dark palette for [`space-black-hole.jpg`](../wallpapers/space-black-hole.jpg).

@@ -14,7 +14,7 @@ Every wallpaper committed to this directory **must** be listed below with source
 
 | Filename | Source URL | Artist / Creator | License / Permission |
 |---|---|---|---|
-| *(none added yet — drop curated images here)* | — | — | — |
+| [`space-black-hole.jpg`](./space-black-hole.jpg) | [MoeWalls — Sci-Fi Black Hole](https://moewalls.com/sci-fi/sci-fi-black-hole-live-wallpaper/) | Xecutioner (Steam Workshop / Wallpaper Engine; uncredited on MoeWalls) | Personal, non-commercial use (original creator retains copyright; per MoeWalls Terms) |
 
 ## Testing a Wallpaper Locally
 
