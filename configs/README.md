@@ -18,7 +18,7 @@ pwsh -NoProfile -File ..\scripts\Backup-Configs.ps1 -All
 
 | Tool | Module | Status | Portable Target Path |
 |---|---|---|---|
-| YASB | [yasb](./software/yasb/README.md) | Ready Slot | `%USERPROFILE%\.config\yasb` |
+| YASB | [yasb](./software/yasb/README.md) | Populated | `%USERPROFILE%\.config\yasb` |
 | Komorebi | [komorebi](./software/komorebi/README.md) | Ready Slot | `%USERPROFILE%\.config\komorebi` |
 | Nilesoft Shell | [nilesoft-shell](./software/nilesoft-shell/README.md) | Ready Slot | `%ProgramFiles%\Nilesoft Shell\imports` |
 | PowerShell 7+ | [powershell](./software/powershell/README.md) | Ready Slot | `$PROFILE` (`%USERPROFILE%\Documents\PowerShell`) |
