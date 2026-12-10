@@ -15,6 +15,7 @@ Every wallpaper committed to this directory **must** be listed below with source
 | Filename | Source URL | Artist / Creator | License / Permission |
 |---|---|---|---|
 | [`space-black-hole.jpg`](./space-black-hole.jpg) | [MoeWalls — Sci-Fi Black Hole](https://moewalls.com/sci-fi/sci-fi-black-hole-live-wallpaper/) | Xecutioner (Steam Workshop / Wallpaper Engine; uncredited on MoeWalls) | Personal, non-commercial use (original creator retains copyright; per MoeWalls Terms) |
+| [`fantasy-enchanted-peaks.jpg`](./fantasy-enchanted-peaks.jpg) | [Wallpaper Abyss (Alpha Coders) — Enchanted Peaks (#1328246)](https://wall.alphacoders.com/big.php?i=1328246) | NaiconPrime | Personal, non-commercial use (original creator retains copyright; per Alpha Coders Terms) |
 
 ## Testing a Wallpaper Locally
 
