@@ -29,7 +29,7 @@
 > [!IMPORTANT]
 > **This repository is actively under development.**
 >
-> **Last update:** 2026-12-06
+> **Last update:** 2026-12-11
 >
 > **Feature checklist:**
 >
@@ -38,7 +38,7 @@
 > - [x] Synchronized list of supported software and CLI tools
 > - [x] Modular per-tool configuration layout (`configs/`)
 > - [x] Core setup, backup, and quality-check scripts (`scripts/`)
-> - [ ] Exported personal application dotfiles (`configs/*/`)
+> - [ ] Additional application dotfiles (`configs/*/`; YASB available, Komorebi + whkd contributions welcome)
 > - [ ] Curated wallpaper collection (`wallpapers/`)
 > - [x] Sample portable color palette (`color_palettes/`)
 > - [x] Community governance, templates, and CI quality gates
@@ -54,7 +54,7 @@ Desktop showcase screenshots (`banner.png`, `preview-dark.png`, and `preview-lig
 ## What It Means
 
 - A wallpaper-driven setup **adapts to your wallpaper**: taskbar, tiling manager, shell, editor, and terminal colors follow the dominant tones of your background image.
-- **Dynamic wallpaper support**: changing your wallpaper updates generated palette files and downstream themes automatically.
+- **Dynamic wallpaper support**: changing your wallpaper updates generated palette files for connected themes. YASB includes color integration; Komorebi + whkd configs and palette integration are open for contribution.
 - **Minimal, clean, and cohesive**: every module is independent so you can adopt the full rice or pick only the tools you use.
 - **Speed and performance first**: lightweight configs and on-demand scripts with zero heavy background polling daemons.
 
@@ -98,7 +98,7 @@ For full step-by-step instructions, read [Getting Started](https://github.com/Th
 Each application has a self-contained module slot under [`configs/software/`](./configs/README.md#desktop-software):
 
 - [YASB](https://github.com/amnweb/yasb) ([module](./configs/software/yasb/README.md)) — Highly configurable Windows status bar written in Python and QML.
-- [Komorebi](https://github.com/LGUG2Z/komorebi) ([module](./configs/software/komorebi/README.md)) — Tiling window manager for Windows.
+- [Komorebi](https://github.com/LGUG2Z/komorebi) ([module](./configs/software/komorebi/README.md)) — Tiling window manager for Windows. Tested Komorebi + whkd configs are welcome; this module currently contains documentation only.
 - [Nilesoft Shell](https://github.com/moudey/Shell) ([module](./configs/software/nilesoft-shell/README.md)) — Context menu manager for Windows File Explorer.
 - [PowerShell 7+](https://github.com/PowerShell/PowerShell) ([module](./configs/software/powershell/README.md)) — Cross-platform modern PowerShell shell and profile.
 - Chromium-based browsers — Chrome, Edge, Brave, Vivaldi, Opera, [Helium Browser](https://github.com/imputnet/helium) ([module](./configs/software/chromium-browsers/README.md)).
@@ -136,6 +136,8 @@ wallpapers-rice/
 ## Contributing
 
 Contributions are welcome. Please read [CONTRIBUTING.md](./CONTRIBUTING.md), follow the [Code of Conduct](./CODE_OF_CONDUCT.md), and check [What to contribute](https://github.com/ThayLoser/wallpapers-rice/wiki/What-to-contribute) on the Wiki. For questions or sharing your setup, use [GitHub Discussions](https://github.com/ThayLoser/wallpapers-rice/discussions).
+
+Contributions of tested **Komorebi + whkd configs** would be appreciated. If you use them with YASB on Windows 11, share sanitized configs, keybindings, and setup instructions in the [Komorebi module](./configs/software/komorebi/README.md#contributions-welcome).
 
 ## AI Policy
 

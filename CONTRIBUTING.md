@@ -8,6 +8,12 @@ Thank you for your interest in contributing to **Wallpaper Rice**. This project 
 - Review [What to contribute](https://github.com/ThayLoser/wallpapers-rice/wiki/What-to-contribute) on the Wiki for open priorities.
 - Check existing [Issues](https://github.com/ThayLoser/wallpapers-rice/issues) and [Discussions](https://github.com/ThayLoser/wallpapers-rice/discussions) to avoid duplicate work.
 
+## Komorebi + whkd Contributions
+
+Contributions of tested Komorebi + whkd configs would be appreciated. The [Komorebi module](./configs/software/komorebi/README.md#contributions-welcome) is a documentation slot awaiting contributions. YASB already includes optional Komorebi controls and workspace widgets, but companion configs are not included.
+
+A contribution should include sanitized `komorebi.json`, any required application rules, and `whkdrc`, with documented config paths, keybindings, installation steps, and the versions tested on Windows 11. Verify startup, workspace switching, and YASB controls. If you include `pywal16` border colors, provide the required template or reload steps and verify a wallpaper change updates them.
+
 ## Development & PR Workflow
 
 1. **Fork & Branch**: Create a focused branch from `main` (e.g., `feat/yasb-pywal-template` or `docs/fix-komorebi-links`).

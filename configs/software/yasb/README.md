@@ -21,7 +21,7 @@
 - **Icons**: `Segoe Fluent Icons` (built into Windows 11).
 - **Font**: **JetBrainsMono Nerd Font (`JetBrainsMono NFP`)** from [Nerd Fonts](https://www.nerdfonts.com/font-downloads) — required because `styles.css` sets `"JetBrainsMono NFP"` and `config.yaml` uses Nerd Font glyphs (base typeface: [JetBrains Mono](https://www.jetbrains.com/lp/mono/)).
 - **Palette Engine**: `pywal16` installed and initialized (`wal -i <wallpaper>`).
-- **Optional**: [Komorebi](https://github.com/LGUG2Z/komorebi) + `whkd` for the `komorebi_control` and `komorebi_workspaces` widgets (companion configs will be added in a future update).
+- **Optional**: [Komorebi](https://github.com/LGUG2Z/komorebi) + `whkd` for the `komorebi_control` and `komorebi_workspaces` widgets. Companion configs are not included; [tested contributions are welcome](../komorebi/README.md#contributions-welcome).
 
 ## pywal16 Color Integration
 

@@ -7,6 +7,7 @@ body:
     attributes:
       value: |
         Share an idea or request a new Windows 11 / `pywal16` integration. Please describe your reasoning clearly in your own words.
+        Contributions of tested Komorebi + whkd configs are welcome. See the [Komorebi contribution guide](https://github.com/ThayLoser/wallpapers-rice/blob/main/configs/software/komorebi/README.md#contributions-welcome) for the requested files and verification steps.
   - type: dropdown
     id: proposal_type
     attributes:
@@ -23,7 +24,7 @@ body:
     id: target_tool
     attributes:
       label: Target Tool or Area
-      placeholder: "e.g., WezTerm, GlazeWM, Spicetify pywal16 reload"
+      placeholder: "e.g., Komorebi + whkd configs, Spicetify pywal16 reload"
     validations:
       required: true
   - type: input

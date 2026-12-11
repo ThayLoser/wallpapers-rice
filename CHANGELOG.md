@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Reframed Komorebi + whkd companion configs as an open contribution opportunity across the README, module guides, contribution instructions, feature request form, and Wiki.
 - Overhauled `README.md` with clear onboarding, accurate feature status, verified upstream tool links, and consistent repository navigation.
 
 ### Removed
