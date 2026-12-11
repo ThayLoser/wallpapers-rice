@@ -17,9 +17,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Updated the repository AI policy, contribution guidelines, media READMEs, issue/PR templates, and companion Wiki to explicitly prohibit AI-generated images, wallpapers, and derived palettes.
 - Reframed Komorebi + whkd companion configs as an open contribution opportunity across the README, module guides, contribution instructions, feature request form, and Wiki.
 - Overhauled `README.md` with clear onboarding, accurate feature status, verified upstream tool links, and consistent repository navigation.
 
 ### Removed
 
+- Removed `fantasy-enchanted-peaks.jpg` and its derived `fantasy-enchanted-peaks.json` palette after confirming the image was AI-generated.
 - Commented-out third-party boilerplate from `README.md` and temporary scratch artifacts from the companion wiki.

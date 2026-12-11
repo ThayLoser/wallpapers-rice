@@ -21,3 +21,4 @@
 ## AI Policy Attestation *(Required)*
 
 - [ ] I have read and followed the repository's [AI Policy](../README.md#ai-policy): I personally reviewed, understood, and tested every change in this PR, and the reasoning above reflects my own understanding.
+- [ ] No AI-generated images, artwork, banners, screenshots, or wallpapers (nor color palettes derived from them) are included in this PR.

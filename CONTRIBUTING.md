@@ -20,8 +20,8 @@ A contribution should include sanitized `komorebi.json`, any required applicatio
 2. **Stay Modular**: Place tool configurations inside `configs/software/<slug>/` or `configs/cli/<slug>/`.
 3. **Use Portable Paths**: Always use environment variables (`%USERPROFILE%`, `%APPDATA%`, `$env:USERPROFILE`, `$PROFILE`) instead of hardcoded local usernames or drive letters.
 4. **Wallpapers & Palettes**:
-   - Keep wallpapers optimized (`<= 5 MB`), named `<category>-<name>.<jpg|png|webp>`, and record source, creator, and license in [`wallpapers/README.md`](./wallpapers/README.md).
-   - Keep sample palettes lightweight and free of personal paths under [`color_palettes/`](./color_palettes/README.md).
+   - Keep wallpapers optimized (`<= 5 MB`), named `<category>-<name>.<jpg|png|webp>`, verified as human-made artwork or authentic photography (**no AI-generated images or wallpapers**), and record source, creator, and license in [`wallpapers/README.md`](./wallpapers/README.md).
+   - Keep sample palettes lightweight, free of personal paths, and derived only from non-AI-generated wallpapers under [`color_palettes/`](./color_palettes/README.md).
 5. **Commit Conventions**: Follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`) so updates map cleanly to [`CHANGELOG.md`](./CHANGELOG.md).
 
 ## Local Verification Requirements
@@ -49,5 +49,6 @@ AI/LLM tools are welcome to assist with drafting, scripting, and learning. Howev
 
 - **Understanding & Testing**: Using AI is never an excuse for failing to understand, review, and test your proposed changes on a real Windows environment.
 - **Human Communication**: Pull request descriptions, issue reports, and discussion comments must reflect genuine human reasoning and motivation from the contributor—not unedited AI-generated filler.
+- **No AI-Generated Images or Wallpapers**: AI-generated wallpapers, artwork, banners, and screenshots—as well as color palettes derived from them—are strictly prohibited anywhere in the repository (`wallpapers/`, `assets/`, `configs/`, `color_palettes/`). Verify provenance before submitting.
 
 Pull requests that fail to meet these standards may be rejected without further notice.

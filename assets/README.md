@@ -14,6 +14,6 @@ Place real desktop screenshots here using these filenames so documentation refer
 
 ## Guidelines
 
-- Only commit real, verified screenshots of this setup—never placeholder stock imagery or unattributed artwork.
+- Only commit real, verified screenshots of this setup—never AI-generated images, banners, artwork, placeholder stock imagery, or unattributed artwork. Desktop showcase screenshots must also use non-AI-generated wallpapers.
 - Avoid exposing personal info (emails, tokens, local usernames) inside terminal or desktop screenshots.
 - Once `preview-dark.png` or `preview-light.png` is added, update the `## Preview` section and status checklist in [README.md](../README.md).

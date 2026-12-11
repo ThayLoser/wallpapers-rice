@@ -145,6 +145,8 @@ I have nothing against the usage of LLMs in the project—in fact, I use them my
 
 However, using AI cannot act as an excuse for failing to understand, review, and test the changes proposed. Furthermore, I expect communication with a real person, not a computer. This includes PR/issue text, comments in discussions, and review replies. A short summary of minor changes may be AI-assisted without explicit disclosure, but the reasoning and motivation behind every change must come from the contributor and reflect their own understanding.
 
+AI-generated images, artwork, banners, screenshots, and wallpapers—as well as color palettes derived from them—are strictly not allowed anywhere in this repository (`wallpapers/`, `assets/`, `configs/`, `color_palettes/`). All visual media must be verified human-made artwork, authentic photography, or real desktop screenshots with clear provenance and attribution.
+
 Pull requests that fail to adhere to these requirements may be rejected without further notice.
 
 ## Credits
