@@ -16,6 +16,9 @@ Every wallpaper committed to this directory **must** be listed below with source
 | Filename | Source URL | Artist / Creator | License / Permission |
 |---|---|---|---|
 | [`space-black-hole.jpg`](./space-black-hole.jpg) | [MoeWalls — Sci-Fi Black Hole](https://moewalls.com/sci-fi/sci-fi-black-hole-live-wallpaper/) | Xecutioner (Steam Workshop / Wallpaper Engine; uncredited on MoeWalls) | Personal, non-commercial use (original creator retains copyright; per MoeWalls Terms) |
+| [`fantasy-tarisland.jpg`](./fantasy-tarisland.jpg) | [Alpha Coders #1341331](https://wall.alphacoders.com/big.php?i=1341331), [GameWallpapers — Tarisland](https://www.gamewallpapers.com/viewwallpaper.php?wallpaper=wallpaper_tarisland_01&titel=Tarisland&nummer=01) | Tarisland — Locojoy Games (developer), Level Infinite (publisher); individual artist uncredited | Copyright retained by the respective rights holders; redistribution permission not established |
+
+**Provenance pending for `fantasy-tarisland.jpg`:** The supplied file is byte-identical to Alpha Coders #1341331 and matches the GameWallpapers preview. An original artist credit and evidence of non-AI production remain unverified. Resolve provenance and redistribution permission before publishing this wallpaper or its derived palette.
 
 ## Testing a Wallpaper Locally
 

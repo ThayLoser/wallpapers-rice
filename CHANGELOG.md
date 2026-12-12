@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Tarisland wallpaper (`fantasy-tarisland.jpg`) and its portable `pywal16` dark palette, added on 2026-12-12.
 - Modular configuration layout under `configs/software/` (10 tools) and `configs/cli/` (4 tools) with portable target paths and drop-in guides.
 - Core PowerShell 7+ utilities in `scripts/`: `Check-Prerequisites.ps1`, `Backup-Configs.ps1`, `Apply-Wallpaper.ps1`, and `Test-RepoQuality.ps1`.
 - Sample portable `pywal16` palette (`color_palettes/sample-nordic-slate.example.json`) and drop-in guides for `assets/`, `wallpapers/`, and `color_palettes/`.
