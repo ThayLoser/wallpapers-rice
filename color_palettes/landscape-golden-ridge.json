@@ -1,0 +1,28 @@
+{
+  "checksum": "0c45031b006d9871e643bda8fc27f459",
+  "wallpaper": "%USERPROFILE%/Pictures/Wallpapers/landscape-golden-ridge.jpg",
+  "alpha": "100",
+  "special": {
+    "background": "#131f2d",
+    "foreground": "#c4c7ca",
+    "cursor": "#c4c7ca"
+  },
+  "colors": {
+    "color0": "#131f2d",
+    "color1": "#7C837E",
+    "color2": "#CA883D",
+    "color3": "#B58654",
+    "color4": "#E2A354",
+    "color5": "#FECA59",
+    "color6": "#FED66B",
+    "color7": "#c4c7ca",
+    "color8": "#626c78",
+    "color9": "#7C837E",
+    "color10": "#CA883D",
+    "color11": "#B58654",
+    "color12": "#E2A354",
+    "color13": "#FECA59",
+    "color14": "#FED66B",
+    "color15": "#c4c7ca"
+  }
+}

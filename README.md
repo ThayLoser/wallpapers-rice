@@ -29,7 +29,7 @@
 > [!IMPORTANT]
 > **This repository is actively under development.**
 >
-> **Last update:** 2026-12-12
+> **Last update:** 2026-12-13
 >
 > **Feature checklist:**
 >
