@@ -1,12 +1,12 @@
 # Modular Tool Configurations
 
-Each supported application and CLI utility in **Wallpaper Rice** lives in a self-contained module directory so you can adopt the full setup or pick only the tools you need.
+Each application and CLI tool has its own module. Use the pieces you want and leave the rest alone.
 
-YASB includes configuration files. Contributions of tested [Komorebi + whkd configs](./software/komorebi/README.md#contributions-welcome) would be appreciated; that module currently contains documentation only. Other modules marked **Ready Slot** also await configuration contributions.
+YASB is the only module with config files right now. The [Komorebi + whkd module](./software/komorebi/README.md#contributions-welcome) is ready for tested configs, and so are the other modules marked **Ready Slot**.
 
 ## Before Applying Any Module
 
-Always back up your existing configuration first:
+Back up your current settings before copying in a module. Preview the backup first, then run it:
 
 ```powershell
 # Dry-run preview

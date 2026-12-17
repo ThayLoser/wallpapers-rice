@@ -11,7 +11,7 @@
 
 ## pywal16 Color Integration
 
-Bind gradient color keys inside Cava's `config` file via a `pywal16` template so visualizer bars mirror the dominant palette extracted from your wallpaper.
+Use a `pywal16` template to set Cava’s gradient colors from your wallpaper palette.
 
 ## Backup & Drop-In Usage
 
@@ -20,4 +20,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules cava -WhatIf
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules cava
 ```
 
-Drop your sanitized Cava `config` file here for portable sharing.
+Add a sanitized Cava `config` file here so others can use your setup.

@@ -2,7 +2,7 @@
 
 # Wallpaper Rice
 
-**A lightweight, wallpaper-driven desktop setup for Windows 11 powered by `pywal16`.**
+**Let your wallpaper set the colors across your Windows 11 desktop.** Wallpaper Rice uses `pywal16` to carry them into your apps and terminal.
 
 <p>
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg" /></a>
@@ -27,7 +27,7 @@
 </div>
 
 > [!IMPORTANT]
-> **This repository is actively under development.**
+> **This project is still taking shape.**
 >
 > **Last update:** 2026-12-13
 >
@@ -49,14 +49,14 @@
 
 ## Preview
 
-Desktop showcase screenshots (`banner.png`, `preview-dark.png`, and `preview-light.png`) are tracked via drop-in slots in [`assets/`](./assets/README.md). Real screenshots will appear here once captured on Windows 11.
+The screenshot spots are ready in [`assets/`](./assets/README.md). I’ll add real Windows 11 desktop captures when they’re ready.
 
 ## What It Means
 
-- A wallpaper-driven setup **adapts to your wallpaper**: taskbar, tiling manager, shell, editor, and terminal colors follow the dominant tones of your background image.
-- **Dynamic wallpaper support**: changing your wallpaper updates generated palette files for connected themes. YASB includes color integration; Komorebi + whkd configs and palette integration are open for contribution.
-- **Minimal, clean, and cohesive**: every module is independent so you can adopt the full rice or pick only the tools you use.
-- **Speed and performance first**: lightweight configs and on-demand scripts with zero heavy background polling daemons.
+- Your wallpaper sets the color palette. The taskbar, window manager, shell, editor, and terminal can pick up its dominant tones.
+- Change wallpapers and `pywal16` can regenerate the palette files used by connected themes. YASB already imports them; tested Komorebi + whkd configs are still welcome.
+- Each tool has its own module. Start with one, or build out the whole setup over time.
+- The scripts run when you ask. The setup avoids heavy background polling daemons.
 
 > [!NOTE]
 > Tested primarily on **Windows 11** with **PowerShell 7+**. Windows 10 is best-effort; some native styling features and icon fonts (`Segoe Fluent Icons`) require manual adjustments on Windows 10.
@@ -89,15 +89,18 @@ pwsh -NoProfile -File .\scripts\Backup-Configs.ps1 -All
 
 # 3. Generate a pywal16 color palette from a wallpaper (dry-run first)
 pwsh -NoProfile -File .\scripts\Apply-Wallpaper.ps1 -WallpaperPath "C:\path\to\wallpaper.jpg" -WhatIf
+
+# 4. Preview saved palettes without changing wallpaper or configuration
+pwsh -NoProfile -File .\scripts\Show-Palette.ps1 -PalettePath ".\color_palettes\landscape-golden-ridge.json"
 ```
 
-For full step-by-step instructions, read [Getting Started](https://github.com/ThayLoser/wallpapers-rice/wiki/Getting-Started) and [Customization](https://github.com/ThayLoser/wallpapers-rice/wiki/Customization) on the Wiki.
+Want the longer walkthrough? Start with [Getting Started](https://github.com/ThayLoser/wallpapers-rice/wiki/Getting-Started), then see [Customization](https://github.com/ThayLoser/wallpapers-rice/wiki/Customization) to choose what belongs on your desktop.
 
 ## Software Included
 
 Each application has a self-contained module slot under [`configs/software/`](./configs/README.md#desktop-software):
 
-- [YASB](https://github.com/amnweb/yasb) ([module](./configs/software/yasb/README.md)) — Highly configurable Windows status bar written in Python and QML.
+- [YASB](https://github.com/amnweb/yasb) ([module](./configs/software/yasb/README.md)) — Windows status bar built with Python and QML.
 - [Komorebi](https://github.com/LGUG2Z/komorebi) ([module](./configs/software/komorebi/README.md)) — Tiling window manager for Windows. Tested Komorebi + whkd configs are welcome; this module currently contains documentation only.
 - [Nilesoft Shell](https://github.com/moudey/Shell) ([module](./configs/software/nilesoft-shell/README.md)) — Context menu manager for Windows File Explorer.
 - [PowerShell 7+](https://github.com/PowerShell/PowerShell) ([module](./configs/software/powershell/README.md)) — Cross-platform modern PowerShell shell and profile.
@@ -113,9 +116,9 @@ Each application has a self-contained module slot under [`configs/software/`](./
 Each CLI utility has a self-contained module slot under [`configs/cli/`](./configs/README.md#command-line-tools):
 
 - [Oh My Posh](https://github.com/jandedobbeleer/oh-my-posh) ([module](./configs/cli/oh-my-posh/README.md)) — Customizable, low-latency prompt theme engine.
-- [Fastfetch](https://github.com/fastfetch-cli/fastfetch) ([module](./configs/cli/fastfetch/README.md)) — Fast, feature-rich system information tool.
+- [Fastfetch](https://github.com/fastfetch-cli/fastfetch) ([module](./configs/cli/fastfetch/README.md)) — System information tool.
 - [Cava](https://github.com/karlstav/cava) ([module](./configs/cli/cava/README.md)) — Cross-platform audio visualizer.
-- [Yazi](https://github.com/sxyazi/yazi) ([module](./configs/cli/yazi/README.md)) — Blazing-fast terminal file manager written in Rust.
+- [Yazi](https://github.com/sxyazi/yazi) ([module](./configs/cli/yazi/README.md)) — Terminal file manager written in Rust.
 
 ## Repository Structure
 
@@ -135,19 +138,19 @@ wallpapers-rice/
 
 ## Contributing
 
-Contributions are welcome. Please read [CONTRIBUTING.md](./CONTRIBUTING.md), follow the [Code of Conduct](./CODE_OF_CONDUCT.md), and check [What to contribute](https://github.com/ThayLoser/wallpapers-rice/wiki/What-to-contribute) on the Wiki. For questions or sharing your setup, use [GitHub Discussions](https://github.com/ThayLoser/wallpapers-rice/discussions).
+Want to help? Start with [CONTRIBUTING.md](./CONTRIBUTING.md), read the [Code of Conduct](./CODE_OF_CONDUCT.md), and check [What to contribute](https://github.com/ThayLoser/wallpapers-rice/wiki/What-to-contribute). Questions and desktop setups belong in [GitHub Discussions](https://github.com/ThayLoser/wallpapers-rice/discussions).
 
-Contributions of tested **Komorebi + whkd configs** would be appreciated. If you use them with YASB on Windows 11, share sanitized configs, keybindings, and setup instructions in the [Komorebi module](./configs/software/komorebi/README.md#contributions-welcome).
+I’d especially like to see tested **Komorebi + whkd configs**. If you run them with YASB on Windows 11, share sanitized config files, keybindings, and setup steps in the [Komorebi module](./configs/software/komorebi/README.md#contributions-welcome).
 
 ## AI Policy
 
-I have nothing against the usage of LLMs in the project—in fact, I use them myself. I believe AI can speed up development in meaningful ways and help with learning new concepts.
+I use LLMs in this project, and they can help with coding and learning. Contributors still need to understand, review, and test every change they submit.
 
-However, using AI cannot act as an excuse for failing to understand, review, and test the changes proposed. Furthermore, I expect communication with a real person, not a computer. This includes PR/issue text, comments in discussions, and review replies. A short summary of minor changes may be AI-assisted without explicit disclosure, but the reasoning and motivation behind every change must come from the contributor and reflect their own understanding.
+For PRs, issues, discussions, and review replies, write as yourself. AI can help with a short summary of minor changes, but explain the reason for the change in your own words. That reasoning should show you understand what you’re proposing.
 
 AI-generated images, artwork, banners, screenshots, and wallpapers—as well as color palettes derived from them—are strictly not allowed anywhere in this repository (`wallpapers/`, `assets/`, `configs/`, `color_palettes/`). All visual media must be verified human-made artwork, authentic photography, or real desktop screenshots with clear provenance and attribution.
 
-Pull requests that fail to adhere to these requirements may be rejected without further notice.
+I may close pull requests that don’t meet these requirements.
 
 ## Credits
 

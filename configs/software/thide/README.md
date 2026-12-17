@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules thide -WhatIf
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules thide
 ```
 
-Drop startup arguments, scheduled-task notes, or config files into this directory.
+Add startup arguments, scheduled-task notes, or config files here.

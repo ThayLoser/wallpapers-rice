@@ -20,4 +20,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules windhawk -Wha
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules windhawk
 ```
 
-Place exported mod JSON snippets and mod lists inside this folder with zero hardcoded machine paths.
+Add exported mod JSON snippets and mod lists here. Remove machine-specific paths before sharing them.

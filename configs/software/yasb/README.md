@@ -29,7 +29,7 @@
 
 ## Post-Copy Adjustments
 
-After copying `config.yaml` and `styles.css` to `%USERPROFILE%\.config\yasb`, review these settings:
+After copying `config.yaml` and `styles.css` to `%USERPROFILE%\.config\yasb`, check these settings:
 
 - **Wallpaper folder**: Replace `C:\Users\<username>\Pictures\Wallpapers` under `widgets.wallpapers.options.image_path` in `config.yaml` with your local wallpaper directory.
 - **Browser bookmarks**: `widgets.quick_launch.options.providers.bookmarks.browser` defaults to `brave` (`Default` profile). Switch this to your preferred browser (`chrome`, `edge`, `firefox`, `vivaldi`, etc.) if needed.
@@ -37,7 +37,7 @@ After copying `config.yaml` and `styles.css` to `%USERPROFILE%\.config\yasb`, re
 
 ## Backup & Apply
 
-Back up any existing YASB configuration first, then copy the files into `%USERPROFILE%\.config\yasb`:
+Back up your current YASB config, then copy these files into `%USERPROFILE%\.config\yasb`:
 
 ```powershell
 # 1. Back up existing YASB config (dry-run, then execute)

@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules firefox-brows
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules firefox-browsers
 ```
 
-Place `userChrome.css` and `userContent.css` presets inside this folder for portable profile adoption.
+Add `userChrome.css` and `userContent.css` presets here so they’re ready to copy into a browser profile.

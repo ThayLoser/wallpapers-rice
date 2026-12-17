@@ -12,7 +12,7 @@
 
 ## pywal16 Color Integration
 
-Map Nilesoft Shell theme colors (`theme.nss`) to `pywal16` background, foreground, and accent tokens via a `pywal16` template so File Explorer context menus adapt to the current wallpaper.
+Use a `pywal16` template to map the background, foreground, and accent colors in `theme.nss` to your wallpaper palette.
 
 ## Backup & Drop-In Usage
 
@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules nilesoft-shel
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules nilesoft-shell
 ```
 
-Drop sanitized `.nss` configuration files here before copying them to `%ProgramFiles%\Nilesoft Shell\imports`.
+Add sanitized `.nss` files here, then copy them to `%ProgramFiles%\Nilesoft Shell\imports`.

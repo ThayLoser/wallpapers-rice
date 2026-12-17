@@ -12,7 +12,7 @@
 
 ## pywal16 Color Integration
 
-Use terminal ANSI palette indices or `pywal16`-generated theme variables in your `.omp.json` / `.omp.yaml` prompt theme so segments automatically match your active wallpaper.
+Use terminal ANSI palette indices or `pywal16` theme variables in `.omp.json` or `.omp.yaml` to match prompt segments to your wallpaper.
 
 ## Backup & Drop-In Usage
 
@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules oh-my-posh -W
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules oh-my-posh
 ```
 
-Place sanitized `.omp.json` or `.omp.yaml` prompt configs inside this directory.
+Add a sanitized `.omp.json` or `.omp.yaml` prompt config here.

@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules spicetify -Wh
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules spicetify
 ```
 
-Contributions for stable Windows 11 Spicetify + `pywal16` integration are tracked on [What to contribute](https://github.com/ThayLoser/wallpapers-rice/wiki/What-to-contribute).
+Help finish the Windows 11 Spicetify + `pywal16` setup. See [What to contribute](https://github.com/ThayLoser/wallpapers-rice/wiki/What-to-contribute) for the current work.

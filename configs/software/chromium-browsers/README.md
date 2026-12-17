@@ -12,7 +12,7 @@
 
 ## pywal16 Color Integration
 
-Use a `pywal16`-compatible Chromium theme generator or custom startpage/CSS extension reading `%USERPROFILE%\.cache\wal` outputs so browser tabs and new-tab pages follow your wallpaper tones.
+Use a Chromium theme generator or start-page extension that reads `%USERPROFILE%\.cache\wal` to carry your wallpaper colors into browser tabs and new-tab pages.
 
 ## Backup & Drop-In Usage
 
@@ -20,4 +20,4 @@ Use a `pywal16`-compatible Chromium theme generator or custom startpage/CSS exte
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules chromium-browsers -WhatIf
 ```
 
-Drop custom Chromium theme manifests or startpage CSS presets into this directory.
+Add custom Chromium theme manifests or start-page CSS presets here.

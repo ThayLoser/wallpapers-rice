@@ -12,7 +12,7 @@
 
 ## pywal16 Color Integration
 
-Pair VS Code with a `wal` theme extension or generated `workbench.colorCustomizations` in `settings.json` so editor chrome, tabs, and integrated terminal match your wallpaper automatically.
+Use a `wal` theme extension or `workbench.colorCustomizations` in `settings.json` to bring your wallpaper colors into the editor, tabs, and integrated terminal.
 
 ## Backup & Drop-In Usage
 
@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules vscode -WhatI
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules vscode
 ```
 
-Place sanitized `settings.json` or `pywal` theme overrides here before copying to `%APPDATA%\Code\User`.
+Add a sanitized `settings.json` or `pywal` theme override here, then copy it to `%APPDATA%\Code\User`.

@@ -12,7 +12,7 @@
 
 ## pywal16 Color Integration
 
-Generate or link `theme.toml` using `pywal16` colors so selection highlights, status bars, and directory panes stay consistent with your desktop theme.
+Use `pywal16` colors in `theme.toml` for Yazi’s selection highlights, status bar, and directory panes.
 
 ## Backup & Drop-In Usage
 
@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules yazi -WhatIf
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules yazi
 ```
 
-Place sanitized `yazi.toml`, `keymap.toml`, and `theme.toml` files in this folder.
+Add sanitized `yazi.toml`, `keymap.toml`, and `theme.toml` files here.

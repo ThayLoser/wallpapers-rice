@@ -12,7 +12,7 @@
 
 ## pywal16 Color Integration
 
-Configure `config.jsonc` display keys using standard ANSI color tokens (`blue`, `cyan`, `magenta`, etc.) or `pywal16` hex templates so Fastfetch output adapts with every `wal -i` run.
+Set `config.jsonc` display colors with ANSI tokens (`blue`, `cyan`, `magenta`, and others) or `pywal16` hex templates. The colors can then follow each `wal -i` run.
 
 ## Backup & Drop-In Usage
 
@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules fastfetch -Wh
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules fastfetch
 ```
 
-Drop sanitized `config.jsonc` and custom ASCII/image logo assets (size-optimized, zero personal paths) here.
+Add a sanitized `config.jsonc` and any optimized ASCII or image logos here. Remove personal paths first.

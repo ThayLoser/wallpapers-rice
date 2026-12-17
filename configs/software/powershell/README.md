@@ -12,7 +12,7 @@
 
 ## pywal16 Color Integration
 
-Your PowerShell profile can initialize Oh My Posh, invoke Fastfetch, and apply cached `pywal16` terminal color sequences on startup with minimal latency.
+Your PowerShell profile can load Oh My Posh, start Fastfetch, and apply cached `pywal16` colors when a shell opens.
 
 ## Backup & Drop-In Usage
 
@@ -21,4 +21,4 @@ pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules powershell -W
 pwsh -NoProfile -File ..\..\..\scripts\Backup-Configs.ps1 -Modules powershell
 ```
 
-Place sanitized `Microsoft.PowerShell_profile.ps1` snippets here (using `$env:USERPROFILE` rather than hardcoded paths).
+Add sanitized `Microsoft.PowerShell_profile.ps1` snippets here. Use `$env:USERPROFILE` instead of a machine-specific path.
